@@ -1,0 +1,10 @@
+# Local Claude Code settings
+.claude/
+
+# Private documents: never publish
+Naman_Khater_Interview_Report.md
+Naman_Khater_Interview_Report.pdf
+
+# Resume drafts (the published resume is Naman_Khater_Resume.pdf)
+*.docx
+Naman_Khater_Resume_Java.pdf

@@ -1,9 +1,9 @@
 ## Hi there 👋
 
-I'm **Naman Khater**, a Full-Stack Software Engineer at GEP Worldwide, building scalable enterprise solutions with Angular, React, ASP.NET, and Node.js. Passionate about clean architecture, Generative AI, and developer experience.
+I'm **Naman Khater**, a Full-Stack Software Engineer at GEP Solutions, building scalable enterprise solutions with Angular, React, ASP.NET, and Node.js. Passionate about clean architecture, Generative AI, and developer experience.
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/naman-22-khater/)
-- 🌐 [Portfolio](https://namankhater.tech/)
+- 🌐 [Portfolio](https://namankhater.com/)
 - 📧 [naman22khater@gmail.com](mailto:naman22khater@gmail.com)
 - 📄 [Resume (PDF)](./Naman_Khater_Resume.pdf)
 
